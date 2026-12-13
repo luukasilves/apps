@@ -290,7 +290,7 @@ th{font-weight:500;color:var(--mut)}
         <span id="need3" role="status" hidden></span>
         <span class="state" id="s-state" aria-live="polite"></span>
       </div>
-      <a class="ghost lnk" id="mail-fb" style="width:max-content" data-t="mailIt" hidden></a>
+      <a class="ghost lnk" id="mail-fb" style="width:max-content;background:var(--lav);color:var(--on-lav);border-color:var(--lav);font-weight:500" data-t="mailIt" hidden></a>
       <p class="done" id="done" data-t="submitted" hidden></p>
       <div class="field" id="sent-field" hidden>
         <div class="fh"><label for="sent" data-t="sentenceQ"></label></div>
@@ -405,12 +405,12 @@ en: {
   preLabel: "What has to be true first?",
   preQ: "Whose is it to change?", poCentre: "The centre’s", poOther: "Another body’s", poNobody: "Nobody’s yet",
   challenge: "Challenge me", sentenceQ: "Your card in one sentence", sentencePh: "When …, an agent …; I still …",
-  sentHelp: "The coach wrote this from your answers when you sent the card. If it is not what you mean, correct it and press Send again.", drafting: "Writing your card in one sentence…",
-  submit: "Send my card", needChoice: "Choose one future first.",
-  submitted: "Sent to Luukas. If you change anything, press Send again. See you at 09:30.",
-  nameLabel: "Your name", needName: "Add your name first.", sendFail: "The card could not be sent from this page. Press the button below: your email app opens with the card written in, and you press send there.", mailIt: "Email my card to Luukas", errKey: "The coach is not available on this link. You can carry on without it.",
+  sentHelp: "The coach wrote this from your answers when you sent the card. If it is not what you mean, correct it and press “Email my card” again.", drafting: "Writing your card in one sentence…",
+  needChoice: "Choose one future first.",
+  submitted: "Your email app should have opened with the card written in. Press send there. If you change anything later, email it again. See you at 09:30.",
+  nameLabel: "Your name", needName: "Add your name first.", sendFail: "Last step: the button below opens your email app with the card written in, addressed to Luukas. Press send there.", mailIt: "Email my card to Luukas", submit: "Finish my card", errKey: "The coach is not available on this link. You can carry on without it.",
   copyCard: "Copy my card",
-  saved: "Saved", saving: "Saving…", local: "Kept on this device until you press Send.", loading: "Loading your card…", slow: "Still connecting. Your answers are kept on this device.",
+  saved: "Saved", saving: "Saving…", local: "Kept on this device.", loading: "Loading your card…", slow: "Still connecting. Your answers are kept on this device.",
   errRate: "The coach is busy. Wait a minute and try again.", errUp: "The coach did not answer. Try again.", errOff: "The coach is switched off here. You can carry on without it.", errJson: "The coach’s answer came back garbled. Try again.",
   leaderTitle: "All cards", leaderCount: "{n} cards, {s} sent", leaderErr: "Could not load the cards.", refresh: "Refresh", copyAll: "Copy all",
   colName: "Name", colArea: "Area", colChoice: "Chosen", colSent: "Sentence", colObj: "What would break", colPre: "True first", colPreOwner: "Whose to change", colDone: "Sent",
@@ -484,12 +484,12 @@ ar: {
   preLabel: "ما الذي يجب أن يتحقق أولًا؟",
   preQ: "من يملك تغييره؟", poCentre: "المركز", poOther: "جهة أخرى", poNobody: "لا أحد بعد",
   challenge: "تحدَّني", sentenceQ: "بطاقتك في جملة واحدة", sentencePh: "عندما …، يقوم وكيل رقمي بـ…؛ وأظل أنا …",
-  sentHelp: "كتب المدرّب هذه الجملة من إجاباتك عند إرسال البطاقة. إن لم تعبّر عمّا تقصد، صحّحها واضغط «أرسل بطاقتي» مرة أخرى.", drafting: "يكتب بطاقتك في جملة واحدة…",
-  submit: "أرسل بطاقتي", needChoice: "اختر صورة أولًا.",
-  submitted: "أُرسلت إلى لوكاس. إذا عدّلت شيئًا، اضغط «أرسل بطاقتي» مرة أخرى. نلقاك الساعة 9:30.",
-  nameLabel: "اسمك", needName: "أضف اسمك أولًا.", sendFail: "تعذّر إرسال البطاقة من هذه الصفحة. اضغط الزر أدناه: سيفتح تطبيق البريد لديك والبطاقة مكتوبة فيه، ثم اضغط إرسال هناك.", mailIt: "أرسل بطاقتي إلى لوكاس بالبريد", errKey: "المدرّب غير متاح عبر هذا الرابط. يمكنك المتابعة من دونه.",
+  sentHelp: "كتب المدرّب هذه الجملة من إجاباتك عند إرسال البطاقة. إن لم تعبّر عمّا تقصد، صحّحها واضغط «أرسل بطاقتي إلى لوكاس بالبريد» مرة أخرى.", drafting: "يكتب بطاقتك في جملة واحدة…",
+  needChoice: "اختر صورة أولًا.",
+  submitted: "يُفترض أن تطبيق البريد فُتح والبطاقة مكتوبة فيه. اضغط إرسال هناك. وإذا عدّلت شيئًا لاحقًا، أرسلها مرة أخرى. نلقاك الساعة 9:30.",
+  nameLabel: "اسمك", needName: "أضف اسمك أولًا.", sendFail: "الخطوة الأخيرة: الزر أدناه يفتح تطبيق البريد لديك والبطاقة مكتوبة فيه وموجّهة إلى لوكاس. اضغط إرسال هناك.", mailIt: "أرسل بطاقتي إلى لوكاس بالبريد", submit: "أكمل بطاقتي", errKey: "المدرّب غير متاح عبر هذا الرابط. يمكنك المتابعة من دونه.",
   copyCard: "انسخ بطاقتي",
-  saved: "محفوظة", saving: "جارٍ الحفظ…", local: "محفوظة على هذا الجهاز حتى تضغط «أرسل بطاقتي».", loading: "جارٍ تحميل بطاقتك…", slow: "ما زال الاتصال جاريًا. إجاباتك محفوظة على هذا الجهاز.",
+  saved: "محفوظة", saving: "جارٍ الحفظ…", local: "محفوظة على هذا الجهاز.", loading: "جارٍ تحميل بطاقتك…", slow: "ما زال الاتصال جاريًا. إجاباتك محفوظة على هذا الجهاز.",
   errRate: "المدرّب مشغول. انتظر دقيقة ثم حاول مرة أخرى.", errUp: "لم يُجب المدرّب. حاول مرة أخرى.", errOff: "المدرّب متوقف هنا. يمكنك المتابعة من دونه.", errJson: "وصلت إجابة المدرّب مشوّهة. حاول مرة أخرى.",
   leaderTitle: "كل البطاقات", leaderCount: "{n} بطاقة، أُرسل منها {s}", leaderErr: "تعذّر تحميل البطاقات.", refresh: "تحديث", copyAll: "انسخ الكل",
   colName: "الاسم", colArea: "المجال", colChoice: "الصورة المختارة", colSent: "الجملة", colObj: "ما الذي سيتعطل", colPre: "ما يجب أن يتحقق أولًا", colPreOwner: "من يملك تغييره", colDone: "أُرسلت",
@@ -560,7 +560,7 @@ let db = null, docRef = null, uid = null, userCap = null, isLeader = false;
 let store = "pending", saving = false, lastSaved = "", saveTimer = null;
 let orKey = "", coach = "pending", busy = false;
 const MODEL = "anthropic/claude-sonnet-5.5", MODEL_QUICK = "anthropic/claude-haiku-5.5";
-const SEND_TO = "https://formsubmit.co/ajax/Luukas@ilves.ai";
+
 
 function touch() {
   const now = new Date().toISOString();
@@ -809,25 +809,10 @@ async function sendCard() {
       if (s) { card.sentence = s.slice(0, 600); $("#sent").value = card.sentence; }
     } catch (e) {}
   }
-  $("#s-state").textContent = tr("saving");
-  const again = !!card.submittedAt;
-  card.submittedAt = new Date().toISOString(); touch();
-  let ok = false;
-  try {
-    const res = await fetch(SEND_TO, {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"},
-      body: JSON.stringify({_subject: "Three futures card: " + card.name.trim() + (again ? " (updated)" : ""), _template: "box", _captcha: "false",
-        name: card.name.trim(), chosen: card.choice ? T.en["l_" + card.choice] : "", sentence: card.sentence, card: cardText(card), data: JSON.stringify(card)})});
-    const j = await res.json().catch(() => ({}));
-    ok = res.ok && String(j.success) === "true";
-  } catch (e) { ok = false; }
-  $("#s-state").textContent = ok ? "" : tr("sendFail");
-  if (!ok) {
-    const body = cardText(card);
-    const href = "mailto:Luukas@ilves.ai?subject=" + encodeURIComponent("Three futures card: " + card.name.trim()) + "&body=" + encodeURIComponent(body.length > 3500 ? body.slice(0, 3500) + "\n…" : body);
-    $("#mail-fb").href = href; $("#mail-fb").hidden = false;
-  } else $("#mail-fb").hidden = true;
-  $("#done").hidden = !ok;
-  if (!ok && !again) card.submittedAt = null;
+  const body = cardText(card);
+  $("#mail-fb").href = "mailto:Luukas@ilves.ai?subject=" + encodeURIComponent("Three futures card: " + card.name.trim()) + "&body=" + encodeURIComponent(body.length > 3500 ? body.slice(0, 3500) + "\n…" : body);
+  $("#mail-fb").hidden = false;
+  $("#s-state").textContent = tr("sendFail");
   touch(); setBusy(false); renderSent();
 }
 function renderSent() { $("#sent-field").hidden = !(coach === "off" || card.sentence.trim() || card.submittedAt); $("#submit").textContent = tr("submit"); }
@@ -976,6 +961,7 @@ $("#copy-prompt").addEventListener("click", e => copy(fmt(tv("prompt"), {a1: car
 $("#next2").addEventListener("click", () => { show(3); touch(); });
 $("#obj").addEventListener("input", e => { card.objection = e.target.value; touch(); });
 $("#pre").addEventListener("input", e => { card.pre = e.target.value; touch(); });
+$("#mail-fb").addEventListener("click", () => { card.submittedAt = new Date().toISOString(); touch(); $("#done").hidden = false; });
 $("#name").addEventListener("input", e => { card.name = e.target.value; touch(); renderNext3(); });
 for (const r of $$('input[name="preOwner"]')) r.addEventListener("change", () => { if (r.checked) { card.preOwner = r.value; touch(); } });
 $("#sent").addEventListener("input", e => { card.sentence = e.target.value; card.sentLocked = true; touch(); });
