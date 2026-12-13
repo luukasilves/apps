@@ -290,6 +290,7 @@ th{font-weight:500;color:var(--mut)}
         <span id="need3" role="status" hidden></span>
         <span class="state" id="s-state" aria-live="polite"></span>
       </div>
+      <a class="ghost lnk" id="mail-fb" style="width:max-content" data-t="mailIt" hidden></a>
       <p class="done" id="done" data-t="submitted" hidden></p>
       <div class="field" id="sent-field" hidden>
         <div class="fh"><label for="sent" data-t="sentenceQ"></label></div>
@@ -407,7 +408,7 @@ en: {
   sentHelp: "The coach wrote this from your answers when you sent the card. If it is not what you mean, correct it and press Send again.", drafting: "Writing your card in one sentence…",
   submit: "Send my card", needChoice: "Choose one future first.",
   submitted: "Sent to Luukas. If you change anything, press Send again. See you at 09:30.",
-  nameLabel: "Your name", needName: "Add your name first.", sendFail: "The card could not be sent just now. Press Send again, or use “Copy my card” and email it to Luukas@ilves.ai.", errKey: "The coach is not available on this link. You can carry on without it.",
+  nameLabel: "Your name", needName: "Add your name first.", sendFail: "The card could not be sent from this page. Press the button below: your email app opens with the card written in, and you press send there.", mailIt: "Email my card to Luukas", errKey: "The coach is not available on this link. You can carry on without it.",
   copyCard: "Copy my card",
   saved: "Saved", saving: "Saving…", local: "Kept on this device until you press Send.", loading: "Loading your card…", slow: "Still connecting. Your answers are kept on this device.",
   errRate: "The coach is busy. Wait a minute and try again.", errUp: "The coach did not answer. Try again.", errOff: "The coach is switched off here. You can carry on without it.", errJson: "The coach’s answer came back garbled. Try again.",
@@ -486,7 +487,7 @@ ar: {
   sentHelp: "كتب المدرّب هذه الجملة من إجاباتك عند إرسال البطاقة. إن لم تعبّر عمّا تقصد، صحّحها واضغط «أرسل بطاقتي» مرة أخرى.", drafting: "يكتب بطاقتك في جملة واحدة…",
   submit: "أرسل بطاقتي", needChoice: "اختر صورة أولًا.",
   submitted: "أُرسلت إلى لوكاس. إذا عدّلت شيئًا، اضغط «أرسل بطاقتي» مرة أخرى. نلقاك الساعة 9:30.",
-  nameLabel: "اسمك", needName: "أضف اسمك أولًا.", sendFail: "تعذّر إرسال البطاقة الآن. اضغط «أرسل بطاقتي» مرة أخرى، أو استخدم «انسخ بطاقتي» وأرسلها بالبريد إلى Luukas@ilves.ai.", errKey: "المدرّب غير متاح عبر هذا الرابط. يمكنك المتابعة من دونه.",
+  nameLabel: "اسمك", needName: "أضف اسمك أولًا.", sendFail: "تعذّر إرسال البطاقة من هذه الصفحة. اضغط الزر أدناه: سيفتح تطبيق البريد لديك والبطاقة مكتوبة فيه، ثم اضغط إرسال هناك.", mailIt: "أرسل بطاقتي إلى لوكاس بالبريد", errKey: "المدرّب غير متاح عبر هذا الرابط. يمكنك المتابعة من دونه.",
   copyCard: "انسخ بطاقتي",
   saved: "محفوظة", saving: "جارٍ الحفظ…", local: "محفوظة على هذا الجهاز حتى تضغط «أرسل بطاقتي».", loading: "جارٍ تحميل بطاقتك…", slow: "ما زال الاتصال جاريًا. إجاباتك محفوظة على هذا الجهاز.",
   errRate: "المدرّب مشغول. انتظر دقيقة ثم حاول مرة أخرى.", errUp: "لم يُجب المدرّب. حاول مرة أخرى.", errOff: "المدرّب متوقف هنا. يمكنك المتابعة من دونه.", errJson: "وصلت إجابة المدرّب مشوّهة. حاول مرة أخرى.",
@@ -820,6 +821,11 @@ async function sendCard() {
     ok = res.ok && String(j.success) === "true";
   } catch (e) { ok = false; }
   $("#s-state").textContent = ok ? "" : tr("sendFail");
+  if (!ok) {
+    const body = cardText(card);
+    const href = "mailto:Luukas@ilves.ai?subject=" + encodeURIComponent("Three futures card: " + card.name.trim()) + "&body=" + encodeURIComponent(body.length > 3500 ? body.slice(0, 3500) + "\n…" : body);
+    $("#mail-fb").href = href; $("#mail-fb").hidden = false;
+  } else $("#mail-fb").hidden = true;
   $("#done").hidden = !ok;
   if (!ok && !again) card.submittedAt = null;
   touch(); setBusy(false); renderSent();
